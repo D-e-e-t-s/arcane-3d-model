@@ -64,10 +64,13 @@ AND FINALLY THIS IS HOW IT ENDED UP!!!:
 <img width="526" height="449" alt="Screenshot 2026-11-07 184217" src="https://github.com/user-attachments/assets/9589cf1c-5f12-4e7c-8139-50d94940341f" />
 
 
+
 | Part | Qty | Unit | Total | Vendor |
-Whole 3D printed thing, 1, $11.22, $11.22, [Printing Legion](https://hackclub.slack.com/archives/D0CR8BS69H6/p1796697028381319)
-Tax & Shipping, ---, ---, $1.50, ---
-Total, ---, ---, $12.72, ---
+| :--- | :---: | :---: | :---: | :--- |
+| Whole 3D printed thing | 1 | $11.22 | $11.22 | [Printing Legion](https://hackclub.slack.com/archives/D0CR8BS69H6/p1796697028381319) |
+| Tax & Shipping | --- | --- | $1.50 | --- |
+| **Total** | --- | --- | **$12.72** | --- |
+
 
 
 Words can't describe how proud I am!
