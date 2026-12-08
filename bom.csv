@@ -1,1 +1,4 @@
-Item, Part Number, Description, Qty, Manufacturer,
+Part, Qty, Unit, Total, Vendor,
+Whole 3D printed thing, 1, $11.22, $11.22, [Printing Legion] (https://hackclub.slack.com/archives/D0CR8BS69H6/p1796697028381319)
+Tax & Shipping, -, -, $1.50, -,
+Total, -, -, $12.72, -
